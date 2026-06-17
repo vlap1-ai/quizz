@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Movie Quiz practice project"
+    />
+    <title>Movie Quiz</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <header>
+      <img
+        id="logo"
+        alt="Movie Quiz Logo"
+        src="https://cdn.freecodecamp.org/platform/universal/fcc_primary.svg"
+      />
+
+      <h1>Movie Quiz</h1>
+
+      <nav>
+        <ul>
+          <li><a href="#player-info">INFO</a></li>
+          <li><a href="#movie-questions">MOVIES</a></li>
+          <li><a href="#review-section">REVIEWS</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <form method="post">
+        <section role="region" aria-labelledby="player-info">
+          <h2 id="player-info">Player Info</h2>
+
+          <div class="info">
+            <label for="player-name">Name:</label>
+            <input
+              type="text"
+              name="player-name"
+              id="player-name"
+            />
+          </div>
+
+          <div class="info">
+            <label for="player-email">Email:</label>
+            <input
+              type="email"
+              name="player-email"
+              id="player-email"
+            />
+          </div>
+
+          <div class="info">
+            <label for="favorite-year">Favorite Year:</label>
+            <input
+              type="date"
+              name="favorite-year"
+              id="favorite-year"
+            />
+          </div>
+        </section>
+
+        <section role="region" aria-labelledby="movie-questions">
+          <h2 id="movie-questions">Movie Questions</h2>
+
+          <div class="question-block">
+            <h3><span class="sr-only">Question</span>1</h3>
+
+            <fieldset class="question">
+              <legend>
+                Iron Man is a character from the Marvel Universe.
+              </legend>
+
+              <ul class="answers-list">
+                <li>
+                  <label for="q1-a1">
+                    <input
+                      type="radio"
+                      id="q1-a1"
+                      name="q1"
+                      value="true"
+                    />
+                    True
+                  </label>
+                </li>
+
+                <li>
+                  <label for="q1-a2">
+                    <input
+                      type="radio"
+                      id="q1-a2"
+                      name="q1"
+                      value="false"
+                    />
+                    False
+                  </label>
+                </li>
+              </ul>
+            </fieldset>
+          </div>
+
+          <div class="question-block">
+            <h3><span class="sr-only">Question</span>2</h3>
+
+            <fieldset class="question">
+              <legend>
+                Harry Potter attends Hogwarts School of Witchcraft and Wizardry.
+              </legend>
+
+              <ul class="answers-list">
+                <li>
+                  <label for="q2-a1">
+                    <input
+                      type="radio"
+                      id="q2-a1"
+                      name="q2"
+                      value="true"
+                    />
+                    True
+                  </label>
+                </li>
+
+                <li>
+                  <label for="q2-a2">
+                    <input
+                      type="radio"
+                      id="q2-a2"
+                      name="q2"
+                      value="false"
+                    />
+                    False
+                  </label>
+                </li>
+              </ul>
+            </fieldset>
+          </div>
+        </section>
+
+        <section role="region" aria-labelledby="review-section">
+          <h2 id="review-section">Movie Reviews</h2>
+
+          <div class="formrow">
+            <div class="question-block">
+              <label for="selector">
+                Do you enjoy superhero movies?
+              </label>
+            </div>
+
+            <div class="answer">
+              <select
+                name="selector"
+                id="selector"
+                required
+              >
+                <option value="">
+                  Select an option
+                </option>
+
+                <option value="yes">
+                  Yes
+                </option>
+
+                <option value="no">
+                  No
+                </option>
+              </select>
+            </div>
+
+            <div class="question-block">
+              <label for="movie-textarea">
+                What is your favorite movie?
+              </label>
+            </div>
+
+            <div class="answer">
+              <textarea
+                id="movie-textarea"
+                name="movie-review"
+                rows="5"
+                cols="24"
+              ></textarea>
+            </div>
+          </div>
+        </section>
+
+        <button type="submit">Submit Quiz</button>
+      </form>
+    </main>
+
+    <footer>
+      <address>
+        Movie Quiz Academy<br />
+        Hollywood<br />
+        California<br />
+        USA
+      </address>
+    </footer>
+  </body>
+</html>
